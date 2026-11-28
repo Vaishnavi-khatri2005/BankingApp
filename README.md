@@ -17,7 +17,7 @@ The Banking Management System allows users to manage basic banking operations th
 - **Transaction History:** View deposit and withdrawal records.
 - **Clear Fields:** Clear the input fields.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **Programming Language:** C#
 - **Framework:** .NET Windows Forms
@@ -26,7 +26,7 @@ The Banking Management System allows users to manage basic banking operations th
 - **Database Connectivity:** ADO.NET
 - **SQL Package:** Microsoft.Data.SqlClient
 
-## 🗄️ Database Structure
+##  Database Structure
 
 The application uses a database named `BankingDB` with two tables:
 
@@ -48,7 +48,7 @@ The application uses a database named `BankingDB` with two tables:
 | Amount | Transaction amount |
 | TransactionDate | Date and time of transaction |
 
-## ⚙️ How to Run the Project
+##  How to Run the Project
 
 1. Clone this repository:
 
